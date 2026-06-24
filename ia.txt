@@ -1,0 +1,24 @@
+1.- Prompt: con los datos que tengo en libros, necesito crear una pagina llamada BiblioApp, esta tiene que contar con sus respectivos filtros con colores para los libros, ademas de que algunos tienen esNovedad: true estos tienen que tener una etiqueta de nuevo llamativa.
+
+Uso: Acá le pedí al ChatBot que necesitaba crear una página, junto con esto se ocupo de eliminar todo lo que habia en Vite y realizar el esqueleto de la página junto con sus filtros y etiquetas de nuevo en algunos libros.
+Muy útil.
+
+2.- Prompt: Centraliza el titulo de BiblioApp moviendolo con el slogan, elimina el texto que dice biblioteca escolar, necesito que cambies el color de las tarjetas de los libros a un color legible y lo mismo con sus fuentes.
+
+Uso: Se le pide la centralización del titulo y slogan de la app, aparte de la eliminación de un texto innecesario, al momento de pedirle cambiar el color de las tarjetas, optó por cambiar solo las fuentes ya que no se encuentra un color cómodo para las tarjetas.
+Poco útil.
+
+3.-Prompt: Necesito que tanto como los botones de filtro y campo de busqueda de texto tengan su useState para guardar lo previamente seleccionado en caso de.
+
+Uso: Acá se le pide que tanto como los botones clickeables como el campo de busqueda de texto para poder guardar los datos, selección de filtros tanto como el texto escrito al momento de buscar.
+Muy útil.
+
+4.- Prompt: Necesito cambiar el color de fondo del titulo BiblioApp, a un color mas legible y cómodo.
+
+Uso: Se le pide que cambie el color de fondo del titulo de la aplicación principal pero este no funcionó, lo cambié manualmente.
+Poco útil.
+
+5.- Prompt: Reducele un poquito el tamaño, ya que esta pasando a llevar a el slogan.
+
+Uso: Por último se le pide una corrección de unos detalles como sería un titulo muy grande que pase a llevar los demás elementos a la vista.
+Muy útil.
